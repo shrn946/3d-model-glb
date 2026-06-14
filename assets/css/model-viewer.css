@@ -1,0 +1,37 @@
+.e3dmv-wrapper {
+	display: flex;
+	justify-content: center;
+	overflow: hidden;
+	position: relative;
+	width: 100%;
+}
+
+.e3dmv-model {
+	display: block;
+	max-width: 100%;
+	min-height: 150px;
+	transform: scale(1) rotateY(0deg);
+	transform-origin: center;
+}
+
+.e3dmv-placeholder {
+	margin: 0;
+	text-align: center;
+}
+
+.e3dmv-error {
+	align-items: center;
+	background: #fff3f3;
+	color: #8a2424;
+	display: flex;
+	inset: 0;
+	justify-content: center;
+	padding: 20px;
+	position: absolute;
+	text-align: center;
+	z-index: 2;
+}
+
+.e3dmv-error[hidden] {
+	display: none;
+}
